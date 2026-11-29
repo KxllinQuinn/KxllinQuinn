@@ -1,6 +1,6 @@
 ### ✉️ ***Ceiko_Mill's Card!!***
 
-### 🌐 [Click Here to View My Card Please.](https://PTVMill.github.io/PTVMill/)
+### 🌐 [Click Here to View My Card Please.](https://KxllinQuinn.github.io/KxllinQuinn/)
 
 <br>
 
@@ -20,15 +20,17 @@
 
 ### 🔗 Socials
 
-* **Spotify**: [kyo_mill](https://open.spotify.com/user/31vsejfj3kgrncenxnnidmzspeei?si=36caa5c4babe4d8f)
+* **Github**: [KxllinQuinn](https://github.com/ceiko-mill)
 
-* **YouTube**: [kyo_mill2](https://www.youtube.com/@ceikomill)
+* **Spotify**: [kyomill](https://open.spotify.com/user/31vsejfj3kgrncenxnnidmzspeei?si=36caa5c4babe4d8f)
 
-* **Discord**: [ceikomill](https://discord.com/users/164437587677806592)
+* **YouTube**: [kyomill2](https://www.youtube.com/@ceikomill)
+
+* **Discord**: [kellinmill](https://discord.com/users/164437587677806592)
 
 * **Roblox**: [ceikomill](https://www.roblox.com/users/75527020/profile)
 
-* **Github**: [ceiko-mill](https://github.com/ceiko-mill)
+
 
 
 ---
