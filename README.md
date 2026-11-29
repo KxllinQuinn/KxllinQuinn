@@ -24,9 +24,11 @@
 
 * **YouTube**: [kyo_mill2](https://www.youtube.com/@ceikomill)
 
-* **Discord**: [kellin_mill](https://discord.com/users/164437587677806592)
+* **Discord**: [ceikomill](https://discord.com/users/164437587677806592)
 
-* **Roblox**: [kelliin_mill2](https://www.roblox.com/users/75527020/profile)
+* **Roblox**: [ceikomill](https://www.roblox.com/users/75527020/profile)
+
+* **Github**: [ceiko-mill](https://github.com/ceiko-mill)
 
 
 ---
